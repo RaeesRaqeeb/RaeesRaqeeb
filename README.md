@@ -61,7 +61,7 @@ Looking for an opportunity to enhance my skills and utilize my extensive experie
 <p align="left">
 <table>
   <tr>
-    <td><img height="170px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RaeesRaqeeb&layout=compact&theme=dark&hide=jupyter%20notebook" /></td>
+    <td><img height="170px" src="https://github-stats-extended.vercel.app/api/top-langs/?username=RaeesRaqeeb&layout=compact&theme=dark&hide=jupyter%20notebook,html,css" /></td>
   </tr>
 </table>
 </p>
